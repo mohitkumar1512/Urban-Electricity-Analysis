@@ -1,2 +1,13 @@
 electricity.csv
 .DS_Store
+
+# Python
+__pycache__/
+.venv/
+
+# Data files (keep directory structure but ignore CSV files)
+data/raw/*.csv
+data/processed/*.csv
+
+# IDE
+.vscode/
